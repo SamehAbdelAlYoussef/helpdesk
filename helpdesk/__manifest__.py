@@ -2,7 +2,7 @@
 # Helpdesk — community edition (GPL-compatible community release)
 
 {
-    'name': 'Helpdesk',
+    'name': 'Helpdesk Pro',
     'version': '19.0.1.7.0',
     'category': 'Services/Helpdesk',
     'sequence': 110,
